@@ -1,0 +1,6 @@
+{
+  "name": "SmartMart 3D",
+  "description": "An interactive, realistic 3D supermarket and full-featured grocery storefront where you can walk through aisles, inspect products on shelves, add items to your cart, and place real-style orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
